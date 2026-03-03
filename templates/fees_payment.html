@@ -1,0 +1,7 @@
+<h1>Pay Fees</h1>
+{% if error %}<p style="color:red">{{ error }}</p>{% endif %}
+<form method="post">{% csrf_token %}
+  Student Name: <input type="text" name="student_name"><br>
+  Amount: <input type="text" name="amount"><br>
+  <button type="submit">Submit</button>
+</form>
